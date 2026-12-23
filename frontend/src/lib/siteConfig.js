@@ -32,7 +32,7 @@ export const siteConfig = {
   about: {
     title: "Profilo e Metodologia",
     paragraphs: [
-      "Ingegnere del software specializzato nello sviluppo di applicazioni e piattaforme web moderne. Realizzo infrastrutture digitali basate su React e Django che garantiscono elevata velocità di esecuzione, rigore architetturale e facilità di gestione nel tempo, eliminando la dipendenza da CMS fragili o plugin ridondanti.",
+      "Sviluppatore full-stack specializzato in applicazioni e piattaforme web moderne. Realizzo infrastrutture digitali basate su React e Django che garantiscono elevata velocità di esecuzione, rigore architetturale e facilità di gestione nel tempo, eliminando la dipendenza da CMS fragili o plugin ridondanti.",
       "Ogni progetto è gestito con un approccio consulenziale diretto: dall'analisi preliminare dei requisiti fino al deployment in produzione e al supporto continuativo. Un unico referente tecnico assicura trasparenza decisionale, tempestività di risposta e piena aderenza agli obiettivi di business.",
     ],
   },
@@ -104,7 +104,7 @@ export const siteConfig = {
       },
       {
         title: "Interlocutore tecnico dedicato",
-        description: "Collaborazione diretta con lo sviluppatore responsabile del codice, eliminando filtri di agenzia e dispersioni comunicative.",
+        description: "Collaborazione diretta con lo sviluppatore responsabile del codice: un solo referente, risposte chiare e nessun passaggio inutile.",
       },
       {
         title: "Tempistiche di rilascio certe",
